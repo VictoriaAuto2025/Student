@@ -9,12 +9,14 @@ public class Tests {
         Student student = new Student("Alice");
         assertEquals("Alice", student.getName());
     }
+
     @Test
     void testSetName() {
         Student student = new Student("Bob");
         student.setName("Jack");
         assertEquals("Jack", student.getName());
     }
+
     @Test
     void testAddValidGrade() {
         Student student = new Student("Diana");
